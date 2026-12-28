@@ -1,0 +1,11 @@
+{
+  "description": "Personal portfolio of Nama Kamu",
+  "repo": "https://github.com/username",
+  "owner": {
+    "username": "username",
+    "email": "emailkamu@example.com"
+  },
+  "record": {
+    "CNAME": "username.github.io"
+  }
+}
